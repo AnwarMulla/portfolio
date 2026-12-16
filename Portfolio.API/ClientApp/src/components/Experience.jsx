@@ -17,7 +17,7 @@ const experiences = [
   {
     role: 'React.js Developer',
     company: 'SMK Solutions',
-    location: 'Bangalore, Karnataka',
+    location: 'Bagalkote, Karnataka',
     date: 'Feb 2025 — Apr 2025',
     techStack: ['React.js', 'JavaScript ES6+', 'HTML5', 'CSS3', 'REST APIs', 'Git'],
     responsibilities: [
@@ -27,7 +27,7 @@ const experiences = [
     ],
   },
   {
-    role: 'Full Stack .NET Intern',
+    role: 'Full Stack .NET Core',
     company: 'Naresh IT',
     location: 'Hyderabad, Telangana',
     date: 'Nov 2023 — Apr 2024',
@@ -48,7 +48,7 @@ function Experience() {
           <span className="section-kicker"><i>03</i> Experience</span>
           <h2 className="section-title">A record of <em>shipping.</em></h2>
           <p className="section-sub">
-            Commercial work, a frontend role and a full-stack internship — each one added
+            Commercial work, a frontend role and a full-stack training program — each one added
             something practical to how I build software today.
           </p>
         </div>
